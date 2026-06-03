@@ -1,0 +1,23 @@
+<!-- templates/results.html -->
+<!doctype html>
+<html>
+<head>
+  <title>Selection Results</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h2>COTS Selection Matrix</h2>
+  <div id="table">
+    {{ results_table|safe }}
+  </div>
+
+  <h2>Trade-off Analysis & Manufacturing Suggestions</h2>
+  <pre>{{ tradeoff_text }}</pre>
+
+  <h3>Diagnostics</h3>
+  <p>Required C (C_req): {{ diagnostics.C_required }}</p>
+  <p>Payload: {{ diagnostics.input_payload }}</p>
+
+  <p><a href="{{ url_for('index') }}">Back</a></p>
+</body>
+</html>

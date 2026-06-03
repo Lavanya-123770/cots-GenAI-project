@@ -1,0 +1,101 @@
+body {
+    background-color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: gray;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.form-container, .results-container {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    border-radius: 10px;
+    border: 2px solid #CBCBCB;
+}
+
+.results-container {
+    width: 600px;
+}
+
+label {
+    font-weight: bold;
+    color: #777C6D;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid #B7B89F;
+    background-color: #F9F9F9;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #533EFD;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3527a7;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #ddd;
+    height: auto;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px;
+    color: gray;
+}
+
+/* Chat UI */
+.chat-container {
+    margin-top: 25px;
+    background: white;
+    padding: 20px;
+    border: 2px solid #CBCBCB;
+    border-radius: 10px;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#chatResponse {
+    background: #f1f1f1;
+    padding: 10px;
+    height: 180px;
+    overflow-y: auto;
+    border-radius: 6px;
+    margin-top: 10px;
+}

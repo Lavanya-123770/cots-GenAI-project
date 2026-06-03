@@ -1,0 +1,20 @@
+part_number,type,bore_mm,outer_mm,width_mm,dynamic_load_N,static_load_N,max_speed_rpm,material,cost_level,availability,sustainability_score,Unnamed: 12,angle,part_number.1,cost_usd,lead_time_delays,supplier_rating,Unnamed: 18,width_mm_num,dynamic_load_N_num,static_load_N_num,max_speed_rpm_num,cost_level_num,cost_usd_num,lead_time_delays_num
+SK_6205,deepgrove,25,52,15.0,14800,7800,18000,bearing_steel,medium,high,3,,nil,SK_6205,12,5,,4,15.0,14800.0,7800.0,18000.0,,12.0,5.0
+SK_6204,deepgrove,20,47,14.0,13500,6550,20000,bearing_steel,medium,high,3,,nil,SK_6204,15,6,,4,14.0,13500.0,6550.0,20000.0,,15.0,6.0
+sk_6206,deepgrove,30,62,16.0,20300,1120,15000,bearing_steel,medium,high,3,,nil,sk_6206,20,7,,4,16.0,20300.0,1120.0,15000.0,,20.0,7.0
+sk_6207-2RS1,deepgrove,35,72,17.0,27000,1530,6300,bearing_steel,high,high,4,,nil,sk_6207-2RS1,28,7,,3,17.0,27000.0,1530.0,6300.0,,28.0,7.0
+sk_6207,deepgrove,35,72,17.0,27000,1530,13000,bearing_steel,medium,high,3,,nil,sk_6207,40,10,,3,17.0,27000.0,1530.0,13000.0,,40.0,10.0
+sk_6208,deepgrove,40,80,18.0,32500,1900,11000,bearing_steel,medium,high,3,,nil,sk_6208,48,12,,3,18.0,32500.0,1900.0,11000.0,,48.0,12.0
+sk_6209,deepgrove,45,85,19.0,35100,2160,11000,bearing_steel,medium,high,3,,nil,sk_6209,90,14,,2,19.0,35100.0,2160.0,11000.0,,90.0,14.0
+sk_6210,deepgrove,50,90,20.0,37100,2320,10000,bearing_steel,medium,high,3,,nil,sk_6210,75,10,,3,20.0,37100.0,2320.0,10000.0,,75.0,10.0
+sk_6320,deepgrove,100,215,47.0,17400,1400,4300,bearing_steel,high,medium,2,,nil,sk_6320,14,6,,4,47.0,17400.0,1400.0,4300.0,,14.0,6.0
+sk_3220A,doublerow,100,180,60.3,17800,1660,3200,bearing_steel,high,medium,2,,30,sk_3220A,18,7,,4,60.3,17800.0,1660.0,3200.0,,18.0,7.0
+nsk_6205,deepgrove,25,52,15.0,15400,7850,18000,bearing_steel,medium,high,3,,nil,nsk_6205,35,11,,3,15.0,15400.0,7850.0,18000.0,,35.0,11.0
+nsk_6205,deepgrove,35,72,17.0,28200,15300,13000,bearing_steel,medium,high,3,,nil,nsk_6205,22,8,,4,17.0,28200.0,15300.0,13000.0,,22.0,8.0
+nsk_6210,deepgrove,50,90,20.0,38500,23200,10000,bearing_steel,medium,high,3,,nil,nsk_6210,50,10,,3,20.0,38500.0,23200.0,10000.0,,50.0,10.0
+nsk_6212,deepgrove,60,110,22.0,57500,36000,8000,bearing_steel,medium,high,2,,nil,nsk_6212,110,15,,2,22.0,57500.0,36000.0,8000.0,,110.0,15.0
+nsk_6310DDU,deepgrove,50,110,27.0,68000,38500,4300,bearing_steel,high,medium,2,,nil,nsk_6310DDU,55,12,,3,27.0,68000.0,38500.0,4300.0,,55.0,12.0
+FAG_6305,tapered_roller,30,62,20.0,19500,11000,13000,bearing_steel,high,medium,2,,nil,FAG_6305,60,15,,4,20.0,19500.0,11000.0,13000.0,,60.0,15.0
+FAG_6412,deepgrove,60,150,35.0,11500,69000,4500,bearing_steel,high,low,2,,nil,FAG_6412,77,16,,3,35.0,11500.0,69000.0,4500.0,,77.0,16.0
+FAG_32206,tapered_roller,30,62,20.0,50500,45500,7500,alloy_steel,high,medium,2,,nil,FAG_32206,30,11,,2,20.0,50500.0,45500.0,7500.0,,30.0,11.0
+FAG_6212,deepgrove,60,110,22.0,51500,36000,6000,bearing_steel,high,medium,2,,nil,FAG_6212,60,9,,4,22.0,51500.0,36000.0,6000.0,,60.0,9.0

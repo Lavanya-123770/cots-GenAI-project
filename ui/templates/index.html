@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COTS Bearing Selection Tool</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-4">
+
+    <h2 class="text-center mb-4">COTS Bearing Selection Tool 🛠</h2>
+
+    <form method="POST" action="/">
+        <!-- Bearing Inputs Section -->
+        <div class="row g-3">
+            <div class="col-md-3">
+                <label>Radial Load (Fr)</label>
+                <input type="number" name="Fr" class="form-control" required>
+            </div>
+            <div class="col-md-3">
+                <label>Axial Load (Fa)</label>
+                <input type="number" name="Fa" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label>Life (L10h)</label>
+                <input type="number" name="L10h" class="form-control" required>
+            </div>
+            <div class="col-md-3">
+                <label>Speed (n)</label>
+                <input type="number" name="n" class="form-control" required>
+            </div>
+            <div class="col-md-3">
+                <label>Shaft Diameter (d)</label>
+                <input type="number" name="d" class="form-control" required>
+            </div>
+            <div class="col-md-3">
+                <label>D max</label>
+                <input type="number" name="Dmax" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label>Min Cost</label>
+                <input type="number" name="min_cost" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label>Max Cost</label>
+                <input type="number" name="max_cost" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label>Lead Time</label>
+                <input type="number" name="lead_time" class="form-control">
+            </div>
+            <div class="col-md-3">
+                <label>Material Preference</label>
+                <select name="material" class="form-select">
+                    <option>-- Select Material --</option>
+                    <option>Steel</option>
+                    <option>Chrome</option>
+                    <option>Stainless</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="btn btn-primary mt-4 w-100">Run Selection</button>
+    </form>
+
+    <hr class="my-4">
+
+    <h3>Results & Ranking</h3>
+    {% if error %}
+    <div class="alert alert-danger">{{ error }}</div>
+    {% endif %}
+
+    {% if results %}
+    <div class="mt-3">{{ results|safe }}</div>
+    {% endif %}
+
+    <hr class="my-4">
+
+    <!-- Ask AI Section -->
+    <h3>Ask AI About Bearings 🔍</h3>
+
+    <div class="input-group">
+        <input id="aiQuery" type="text" class="form-control" placeholder="What is bearing?">
+        <button class="btn btn-dark" onclick="askAI()">Ask AI</button>
+    </div>
+
+    <div class="bg-white p-3 rounded mt-3 border">
+        <b>AI Response:</b>
+        <p id="aiResponse" class="mt-2 text-secondary">Waiting...</p>
+    </div>
+</div>
+
+<script>
+async function askAI() {
+    const query = document.getElementById("aiQuery").value;
+    document.getElementById("aiResponse").innerText = "Thinking...";
+
+    try {
+        const response = await fetch("/ask_ai", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({ query })
+        });
+
+        const data = await response.json();
+        console.log("AI Response:", data);
+
+        document.getElementById("aiResponse").innerText =
+            data.response || "No response";
+    } catch (err) {
+        document.getElementById("aiResponse").innerText = "Error connecting to AI";
+    }
+}
+</script>
+
+</body>
+</html>
